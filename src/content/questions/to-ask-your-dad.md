@@ -25,7 +25,7 @@ things like places, jobs, objects and decisions, because those are the
 doors most fathers walk through more easily than feelings. The feelings
 usually follow on their own.
 
-## A few things that help
+## Getting him talking
 
 - **Ask about things, not feelings.** "What was your first car?" leads to
   more than "were you happy back then?"
@@ -83,13 +83,13 @@ usually follow on their own.
 
 ## Being a father
 
-34. What do you remember about the day I was born?
+34. Where were you when I was born, and what did you do right after?
 35. What did you worry about most when we were young?
 36. What was the best part of being a dad when we were small?
 37. Was there something you wanted to give us that you never had?
 38. What's a time you were proud of me that I might not know about?
 39. What did you get wrong, if you're honest?
-40. What do you think I get from you?
+40. Which of your habits do you see in me?
 
 ## Practical wisdom
 
@@ -100,7 +100,7 @@ usually follow on their own.
 45. What's the right way to apologise?
 46. What do you do when you can't sleep from worry?
 
-## Now
+## His life now
 
 47. What does an ordinary day look like for you?
 48. What are you enjoying these days?
@@ -123,14 +123,14 @@ usually follow on their own.
 
 60. Who was your best friend as a boy?
 61. What did you and your friends do on a Saturday night at twenty?
-62. Which friend have you known the longest?
+62. Which old friend would you most like to see again?
 63. What was the music, the films, the sport everyone cared about when you were young?
 64. What big news event do you remember exactly where you were for?
 65. What did people your age argue about?
 66. What has changed most since you were young, for better and worse?
 67. Who's the friend you'd call if you were in trouble?
 
-## Love and marriage
+## Him and Mom
 
 68. What did you first notice about Mom?
 69. What was your first date like?
@@ -148,9 +148,9 @@ usually follow on their own.
 78. Where's the best place you ever went on holiday?
 79. What did you do on your days off when we were small?
 
-## Just for fun
+## Funny questions to ask your dad
 
-80. What's the most trouble you ever got into?
+80. What's the closest you ever came to getting caught?
 81. What's the worst job you ever had?
 82. What was your best excuse for being late?
 83. What did you get away with that your parents never found out about?
@@ -162,18 +162,33 @@ usually follow on their own.
 89. If you could have any job for one day, what would it be?
 90. What's your go-to dad joke, and where did you get it?
 91. What's the strangest food you've ever eaten?
-92. Which of your children is most like you? Be honest.
+92. Which of us would fix something the way you would?
 93. What did you think of me the first time you held me?
 
 ## Looking back
 
-94. What are you most grateful for?
+94. What's something small you're thankful for most days?
 95. What do you believe now that you didn't at thirty?
 96. What does a good life look like to you?
 97. When have you been happiest?
 98. What do you want your grandchildren to know about you?
 99. What do you hope I remember about you?
 100. What's a question you wish someone had asked you?
+
+## When he answers in one word
+
+Most people who try these questions with their fathers hit the same wall.
+
+- **What goes wrong.** You ask "What was your father like?" He says
+  "Strict." Silence. You try "Were you close?" He says "Not really." The
+  call moves on to the cricket score.
+- **What tends to work.** Ask about something his father *did*: "What did
+  your father do on a Sunday morning?" "Read the paper. Nobody was allowed
+  to talk to him until he finished it." "What happened if you did?" Now
+  there's a story, and "strict" has a picture attached to it.
+
+If a question gets one word, don't push the same question harder. Swap
+the feeling for an object, a place or a routine, and ask again next week.
 
 ## Asking, week after week
 

@@ -27,7 +27,7 @@ correct each other's versions. For lists aimed at one parent, see
 [questions to ask your mom](/questions/to-ask-your-mom/) and
 [questions to ask your dad](/questions/to-ask-your-dad/).
 
-## A few things that help
+## Asking two people at once
 
 - **Ask each of them separately sometimes.** Two people's memories of the
   same event are rarely the same, and the differences are part of the story.
@@ -44,7 +44,7 @@ correct each other's versions. For lists aimed at one parent, see
 3. What did you want to do with your lives back then?
 4. What music were you listening to at twenty?
 5. Who were your closest friends?
-6. What was your first job?
+6. What were your first jobs, and how did you each get them?
 7. What's something you did when you were young that you've never told us?
 8. What did your own parents expect of you?
 
@@ -85,7 +85,7 @@ correct each other's versions. For lists aimed at one parent, see
 32. Is there a family recipe someone should learn?
 33. Which relative should I get to know better while I can?
 
-## Now
+## Their life now
 
 34. What does a good week look like for you now?
 35. What are you each enjoying these days?
@@ -115,7 +115,7 @@ correct each other's versions. For lists aimed at one parent, see
 53. What do you think matters more than people realise?
 54. What did you learn from a failure?
 
-## Just for fun
+## Funny questions to ask your parents
 
 55. What's the most trouble either of you ever got into?
 56. Who was the better dancer, honestly?
@@ -133,19 +133,34 @@ correct each other's versions. For lists aimed at one parent, see
 68. What's your favourite bad film?
 69. What's one thing you'd still like to try together?
 
-## What they've learned
+## The long view
 
-70. What do you know now that you wish you'd known at thirty?
+70. What did you each learn the hard way?
 71. What's the best decision you ever made?
 72. What would you do differently?
 73. What makes a marriage work, in your experience?
-74. What are you most proud of?
+74. What are you proudest of, together?
 75. What's the best advice your own parents gave you?
 76. What do you hope your grandchildren learn from you?
 77. When were you happiest as a family?
 78. What do you want us to remember about you?
 79. What's something you've always wanted to tell us?
 80. Is there a question you're surprised nobody has asked you?
+
+## When their stories don't match
+
+Ask both parents how they met, separately, and you'll often get two
+different stories. That's not a problem to fix; it's the best part.
+
+- **Asked together**, one parent tells the official version and the other
+  nods along. You get the story the family already knows.
+- **Asked apart**, your mother remembers the wedding where they met; your
+  father insists it was the bus stop a week earlier, and that he'd noticed
+  her long before she noticed him. Put the two versions side by side next
+  time you're all together, and watch them argue happily for an hour.
+
+The differences show you what each of them thought mattered, which is
+exactly what a list of facts can't.
 
 ## The habit, not the interview
 

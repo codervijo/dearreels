@@ -26,7 +26,7 @@ questions are written for grandchildren of any age, and for parents helping
 young children ask. They work well across a distance too: a question by
 message, an answer by voice note.
 
-## A few things that help
+## Getting grandparents talking
 
 - **Start with places.** "What did your village look like?" is easier to
   answer than "tell me about your life."
@@ -61,8 +61,8 @@ message, an answer by voice note.
 
 ## Growing up and leaving home
 
-16. What did you want to be when you grew up?
-17. What was your first job?
+16. What did your parents hope you'd become?
+17. What was the first work you were paid for, and who paid you?
 18. When did you leave home, and why?
 19. What was it like to move to a new place?
 20. What did you do with your first money?
@@ -102,7 +102,7 @@ message, an answer by voice note.
 
 ## For grandchildren to ask
 
-42. What was I like as a baby?
+42. What was I like the first time you met me?
 43. What's your favourite thing we've done together?
 44. What were you like when you were my age?
 45. What games did you play when you were little?
@@ -165,7 +165,7 @@ message, an answer by voice note.
 87. What sport or game did you love?
 88. What's a story from your life you've never told anyone in the family?
 
-## Just for fun
+## Funny questions to ask your grandparents
 
 89. What's the naughtiest thing you ever did as a child?
 90. Did you have a nickname? How did you get it?
@@ -180,7 +180,24 @@ message, an answer by voice note.
 99. What's the best thing about being a grandparent?
 100. What do you think I'll be like when I'm your age?
 
-## When you live far away
+## Asking across a language gap
+
+Many grandchildren don't speak their grandparents' first language well,
+and that's where many of the best stories are kept.
+
+- **What goes wrong.** A grandchild asks in English, the grandparent
+  answers in careful, simple English, and the story comes out flat: "I grew
+  up in a village. We were poor. It was hard."
+- **What works better.** Let them answer in the language they grew up in,
+  even if the grandchild can't follow every word. A parent can translate
+  later, or the recording can wait until someone can. The same question
+  answered in Gujarati or Tagalog often comes back three times as long, with
+  jokes in it.
+
+Ask in whatever language you share; let them answer in whichever one the
+memory lives in.
+
+## Grandparents in another country
 
 For many families the grandparents live in another country, and weekly
 video calls are short and noisy, with the toddler wandering off-screen.

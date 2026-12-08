@@ -26,7 +26,7 @@ the kitchen table, or one at a time in a message. Don't treat them as a
 checklist. One good question, asked properly and followed with "tell me
 more", is worth twenty ticked off a list.
 
-## A few things that help
+## How to ask her
 
 - **Ask one at a time.** A question a week will get you more than an
   interview ever does. People open up when it isn't a performance.
@@ -55,7 +55,7 @@ more", is worth twenty ticked off a list.
 
 11. What was your mother like when you were young?
 12. What's something your mother used to say that you still hear in your head?
-13. What do you know about how your parents met?
+13. What's the story of your parents' wedding, as you heard it?
 14. Which relative did you love visiting, and why?
 15. What did your family argue about?
 16. What's something your mother did for you that you only understood later?
@@ -112,7 +112,7 @@ more", is worth twenty ticked off a list.
 52. Which friend have you known the longest?
 53. Who's the friend you'd call in the middle of the night?
 54. Was there a friendship that ended that you still miss?
-55. What did you and your friends do on a Saturday night at twenty?
+55. Where did you and your friends go when you wanted to have fun?
 56. Which of your friends do you think I'd like most?
 57. Who did you confide in when you were young?
 58. What's the best thing a friend ever did for you?
@@ -140,7 +140,7 @@ more", is worth twenty ticked off a list.
 74. Is there a recipe you've never written down?
 75. What food from home do you miss most?
 
-## Just for fun
+## Funny questions to ask your mom
 
 76. What's the most trouble you ever got into?
 77. What was the worst haircut you ever had?
@@ -156,13 +156,13 @@ more", is worth twenty ticked off a list.
 87. What's the best prank you ever played, or had played on you?
 88. Which of your children is most like you? Be honest.
 89. What's something you've always wanted to try but haven't dared?
-90. What's your most useless talent?
+90. What's a talent of yours nobody in the family knows about?
 
 ## The bigger questions
 
 91. What are you most grateful for?
 92. What do you believe now that you didn't believe when you were young?
-93. What's the best advice anyone ever gave you?
+93. What advice did your mother give you that you ignored?
 94. What would you tell your younger self?
 95. What do you hope your grandchildren know about you?
 96. When have you felt most at home?
@@ -171,17 +171,32 @@ more", is worth twenty ticked off a list.
 99. Is there anyone you've lost touch with that you think about?
 100. What should I ask you that I haven't?
 
+## What a follow-up looks like
+
+The first answer is rarely the story. Say you ask question 3, about the
+dish her mother cooked that she's never managed to recreate.
+
+- **The flat version.** "Oh, her fish curry. Mine never tastes the same."
+  If you move on to the next question here, you've got a fact.
+- **The follow-up.** "What's different about it?" "She used to grind the
+  coconut by hand, on a stone. We had to sit and wait while she did it."
+  "Who was 'we'?" Now she's telling you about her sisters, the kitchen, and
+  a Sunday afternoon fifty years ago.
+
+Two follow-ups usually do it: *what was that like?* and *who else was
+there?* Don't rush to the next number on the list.
+
 ## Making it a habit
 
 The hard part isn't finding questions; it's asking them. Weeks fill up, the
 call ends up being about logistics again, and the question you meant to
 ask waits for a better moment.
 
-That's the gap [Dearreels](/#how) was built for. Each week, a single
-thoughtful question goes to your mother on WhatsApp, written by a person and
-sent in her language. She replies when she likes, by voice note, video,
-photo or a few lines of text. At the end of the year, your family has every
-answer in one private archive.
+That's the gap [Dearreels](/#how) was built for. Instead of you finding
+the moment, the question finds her: one a week, on the WhatsApp she
+already checks every morning, in the language she'd choose. She can answer
+over her tea, in a voice note, days later if she likes. By the end of the
+year, the family has a whole archive of her answers, in her own voice.
 
 If your father is still around, the [questions to ask your dad](/questions/to-ask-your-dad/)
 are a good companion to this list. For the harder questions, about regrets

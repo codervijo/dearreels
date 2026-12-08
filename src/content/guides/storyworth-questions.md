@@ -117,7 +117,7 @@ start where your parent is most comfortable.
 
 26. What was the first day of your first real job like?
 27. Who was the best boss you ever had?
-28. What work are you proudest of?
+28. What did your work teach you about people?
 29. Was there a job you wanted and didn't get?
 30. What did you learn at work that no school could have taught you?
 
@@ -126,7 +126,7 @@ start where your parent is most comfortable.
 31. What do you remember about the day your first child was born?
 32. What was the hardest year of raising children?
 33. What's a story about one of your children they've never heard?
-34. What did you worry about that turned out not to matter?
+34. What did you lose sleep over as a young parent?
 35. What family tradition did you start yourself?
 
 ### Places
@@ -146,14 +146,14 @@ start where your parent is most comfortable.
 ### What you know now
 
 44. What's the best advice you've ever been given?
-45. What do you believe now that you didn't at thirty?
+45. What have you changed your mind about over the years?
 46. What would you tell your twenty-year-old self?
 47. What makes a good friend?
 48. What are you still curious about?
 
 ### For the people who come after
 
-49. What do you hope your grandchildren know about you?
+49. What part of your life would you most like a grandchild to write down?
 50. Which family recipe should never be lost?
 51. What should we keep doing as a family after you're gone?
 52. What question do you wish someone had asked you?
@@ -164,11 +164,12 @@ You don't need a subscription to use any of these. A question sent as a
 message on a Sunday morning works, and so does one asked on a call.
 What matters is the rhythm: one at a time, every week, with time to think.
 
-If your parent lives abroad, would rather talk than write, or tells their
-best stories in another language, [Dearreels](/#how) does the same weekly
-rhythm on WhatsApp: one question, written by a person and sent in their
-language, answered by voice note, video, photo or text. The year's replies
-become a private family archive. For a side-by-side comparison, see
+Storyworth suits parents who like to write. If yours would rather talk,
+lives abroad, or tells their best stories in another language,
+[Dearreels](/#how) keeps the same one-question-a-week rhythm but moves it
+to WhatsApp, where a reply can be a two-minute voice note in Malayalam or
+Spanish instead of an essay in English. The replies are kept in a private
+family archive. For a side-by-side comparison, see
 [a Storyworth alternative for families who live far apart](/guides/storyworth-alternative/).
 
 More questions by person: [your mom](/questions/to-ask-your-mom/),

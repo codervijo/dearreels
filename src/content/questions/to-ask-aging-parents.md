@@ -88,7 +88,7 @@ enjoyable conversation of the week, and the answers are worth keeping.
 34. Are you comfortable financially, or is anything worrying you?
 35. Is there someone you trust to help with bills if you ever need it?
 36. Where are your important documents kept?
-37. Is there a will, and does someone know where it is?
+37. Who would you want to help with paperwork if it ever got too much?
 38. Have you named someone to make decisions if you can't?
 39. Are there any accounts or debts we should know about?
 
@@ -113,6 +113,22 @@ post or the stairs they've started avoiding.
 49. Would it help if I sorted some things out online for you?
 50. How would you like to stay in touch between visits?
 
+## A practical conversation, two ways
+
+Take question 31: where they'd want to live if they couldn't stay in the
+house.
+
+- **How it goes wrong.** On a visit, after noticing the stairs, you say:
+  "Mum, we need to talk about you moving." She hears that a decision has
+  already been made about her. The conversation ends, and it's harder to
+  raise next time.
+- **How it goes better.** On an ordinary call: "I was reading about
+  people adapting their homes as they get older. If the stairs ever got
+  too much, what would you want? Stay and adapt the house, or move
+  somewhere smaller?" She's being asked for her preference, not told about
+  a problem. Even if she says "I'm not going anywhere," you've learned
+  something, and the subject is now open.
+
 ## The deeper questions
 
 If you're looking for the harder questions, about regrets, how they want
@@ -125,12 +141,12 @@ The mistake most of us make is waiting for the right moment to have The
 Conversation: a long visit, a quiet evening, the right mood. That moment
 rarely arrives, and when it does, it carries too much weight.
 
-What works better is a small, regular rhythm. [Dearreels](/#how) sends your
-parent one gentle question a week on WhatsApp, written by a person and sent
-in their own language. They answer when they like, by voice note, video or
-text. Over a year, the answers build into a private archive for the
-family. It keeps you close now, week by week, and that closeness is what
-makes the practical conversations possible when they come.
+What works better is a small, regular rhythm of the warm questions, so the
+practical ones don't arrive out of nowhere. [Dearreels](/#how) takes care
+of that rhythm: a gentle question each week on WhatsApp, about their life
+rather than their health, which they can answer by voice note whenever
+they like. Parents who are used to being asked about their memories every
+week tend to find it easier to talk about the harder things too.
 
 If you live far from your parents, read
 [staying close to parents who live far away](/essays/staying-close-to-parents-far-away/).

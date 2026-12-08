@@ -53,10 +53,10 @@ that memory is one of the few things a person who has everything can't
 buy for themselves.
 
 - **A year of questions.** One question a week about their life, answered
-  in their own words. [Dearreels](/#how) sends it on WhatsApp, written by
-  a person and sent in the grandparent's own language. They reply when
-  they like, by voice note, video, photo or text, and the family gets a
-  private archive of every answer at the end of the year. For
+  in their own words. [Dearreels](/#how) sends each one to the
+  grandparent's WhatsApp, in the language they'd tell it in, and the
+  grandchildren end up with a year of Grandma's or Grandpa's stories in
+  their actual voice. For
   grandparents who live in another country, it's often the only regular
   way their stories reach the grandchildren.
 - **A recorded conversation** at a family gathering, with the grandparents
@@ -82,7 +82,7 @@ every day: favourite treats, good tea or coffee, a food from where they
 grew up, books by authors they love, plants or seeds, a warm blanket, or a
 photo of the grandchildren for a frame they already have.
 
-## How to choose
+## Choosing for your grandparents
 
 - **Ask the grandchildren.** Children are often better than adults at
   knowing what would make a grandparent laugh.
@@ -105,7 +105,7 @@ every month, and the grandparents get one question a week about their own
 childhood to answer by voice note. By the next visit, the children know
 stories they'd never have heard on a call.
 
-## Common questions
+## Questions families ask
 
 **What do you get grandparents who don't want anything?** Time with the
 grandchildren, or something that brings the grandchildren closer:

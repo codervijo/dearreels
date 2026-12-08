@@ -92,11 +92,10 @@ voice.
 - **Their stories, in their own voice.** A year of questions and answers
   becomes something the whole family keeps.
 
-That last one is what [Dearreels](/#how) does. Each week your parent gets
-one question on WhatsApp, written by a person and sent in their own
-language. They answer when they like, by voice note, video, photo or text.
-At the end of the year the family receives a private archive of every
-reply. It works especially well for parents who live far away, or who'd
+That last one is what [Dearreels](/#how) is: a gift that arrives every
+week instead of once. Your parent gets a question on WhatsApp and answers
+it however suits them, often as a voice note. You hear a new story each
+week, and at the end of the year the family keeps all of them. It works especially well for parents who live far away, or who'd
 rather talk than write. If you're comparing options, see
 [a Storyworth alternative for families who live far apart](/guides/storyworth-alternative/).
 

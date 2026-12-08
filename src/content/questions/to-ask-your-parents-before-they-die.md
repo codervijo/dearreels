@@ -42,7 +42,7 @@ anywhere else once your parent is gone.
 
 ## Who they were before you
 
-1. What's your earliest memory?
+1. What's the first thing you remember about your own home?
 2. What was the house you grew up in like? Which room do you remember best?
 3. What were your parents like when you were small?
 4. Who in the family were you closest to, and why?
@@ -74,7 +74,7 @@ anywhere else once your parent is gone.
 24. When did you feel most like yourself?
 25. What would you have done if you hadn't done what you did?
 
-## What they've learned
+## What life taught them
 
 26. What do you know now that you wish you'd known at thirty?
 27. What's the best advice anyone ever gave you?
@@ -87,7 +87,7 @@ anywhere else once your parent is gone.
 
 ## You and them
 
-34. What do you remember about the day I was born?
+34. What did you feel the first time you held me?
 35. What was I like as a child that I wouldn't remember?
 36. What do you think I got from you? From the rest of the family?
 37. When were you proudest of me?
@@ -154,17 +154,33 @@ glad to have asked:
 Sometimes the best thing to do is not ask at all, but sit with them and
 tell them what they've meant to you. Saying it is as important as asking.
 
+## When a question lands wrong
+
+Some questions on this list will occasionally hurt, however gently you ask.
+
+- **An example.** You ask your father question 42, whether he regrets
+  anything. He goes quiet, then says "Why are you asking me that? Is
+  something wrong?" He's heard the question as news about his health.
+- **What to do.** Say plainly why you asked: "Nothing's wrong. I just
+  realised I don't know, and I'd like to." Then let it go and ask
+  something lighter. Weeks later, many parents come back to it on their
+  own, often with the real answer.
+
+A question that lands wrong once hasn't failed. It's usually been heard,
+and it's waiting.
+
 ## Why this works better as a habit
 
 The hardest thing about this list is that there is never a natural moment
 to bring it up. The visit is short, the call gets taken over by news and
 health updates, and the question you meant to ask waits for next time.
 
-That's the gap [Dearreels](/#how) was built to close. One question a week
-reaches your parent on WhatsApp, written by a person and sent in their own
-language. They answer when they like, by voice note, video, photo or text.
-Over a year the replies build into a private family archive, and more
-importantly, you hear from them every week, now, while they're here.
+That's why [Dearreels](/#how) works as a weekly habit rather than a single
+conversation. Each week one of these questions, starting with the easy
+ones, arrives on your parent's WhatsApp. They reply in their own time and
+their own words, often by voice note. The answers you'd regret not having
+build up quietly over a year, and in the meantime you hear from them every
+week, now, while they're here.
 
 For gentler, less end-of-life questions, see the
 [questions to ask aging parents](/questions/to-ask-aging-parents/), or the
