@@ -121,3 +121,32 @@ volume (Serpstat, 2026-12-08), so the phrase has to stay in the title to rank.
 The broader rule: ranking isn't the only goal. Readers of these pages are
 often going through something hard, so on-page wording stays gentle even
 when the search phrase isn't (`docs/CLAUDE.md` § Conventions, content tone).
+
+## v1.E plan (2026-12-08)
+
+**SERPs (US, via treg, 2026-12-08).** "gifts for aging parents" and "gift for
+elderly parents" return the same set: Amazon, Oprah Daily, a home-care
+agency list, Peacock Parent, Good Housekeeping, Yahoo Shopping, Reddit
+r/GenX ("what do we buy our aging parents who don't need anything"). "Gift
+ideas for grandparents who have everything" is a different set: Amazon,
+Reddit, Wirecutter, NCOA, Costco, Uncommon Goods, Puzzery. "Best gifts for
+elderly" is led by Sunrise Senior Living, Amazon and Etsy.
+
+**Angle.** Every high-authority result is a product roundup with named
+products and prices. We haven't tested products and won't state product
+facts we can't source, so we don't compete there. The open angle, visible in
+Reddit, Yahoo's "services" list, Puzzery's "scheduled calls" and a YouTube
+video titled "Why your elderly parents don't want more stuff", is **gifts
+that aren't more stuff**: time, help, connection, their own stories. That
+angle is also what Dearreels is. Gift *categories* only, no product names
+or prices, no health or safety claims.
+
+| URL | Target | Notes |
+|---|---|---|
+| `/guides/gifts-for-aging-parents/` | gifts for aging parents (2,400, KD 27), gift for elderly parents (2,400, KD 16), gift ideas for aging parents (590, KD 11), best gifts for elderly (1,000, KD 9) | one page, since the first three share a SERP |
+| `/guides/gifts-for-grandparents-who-have-everything/` | gift ideas for grandparents who have everything (1,000, KD 11) | separate SERP; written for parents choosing with their children |
+
+Christmas variants are skipped (too late for 2026); the pages are evergreen
+and in place ahead of Mother's Day 2027. With 4 guides, `/guides/` crosses
+the ~3-entry threshold for a hub index page (`docs/CLAUDE.md` deferred
+decisions), so v1.E adds it.

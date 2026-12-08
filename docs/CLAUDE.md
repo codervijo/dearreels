@@ -121,8 +121,9 @@ future Claude sessions don't re-propose them.
 - **Landing hero copy** ("captures your parents' stories", the
   preservation framing) — left for the operator to rewrite (v1.A decision,
   2026-10-30). The wordmark typo was fixed in v1.B.
-- **Hub index pages for `/guides/` and `/essays/`** — not built while each
-  holds one page, to avoid thin pages. Add one when a hub reaches ~3 entries,
-  and update the breadcrumbs in `[hub]/[slug].astro`.
+- **Hub index page for `/essays/`** — not built while it holds one page, to
+  avoid a thin page. Add one when it reaches ~3 entries, and update the
+  breadcrumbs in `[hub]/[slug].astro`. (`/guides/` got its hub in v1.E,
+  2026-12-08, at 4 entries.)
 - **FAQPage schema** — not used. The question lists aren't Q&A pairs, and
   marking them up as FAQs would misrepresent them.

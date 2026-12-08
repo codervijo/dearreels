@@ -32,10 +32,10 @@ const d = entry.data;
 const path = `/${hub}/${entry.id}/`;
 const site = "https://dearreels.com";
 
-// Only /questions/ has a hub index today; guides/essays crumbs skip the hub.
+// /questions/ and /guides/ have hub index pages; essays crumbs skip the hub.
 const breadcrumbs = [
   { name: "Home", path: "/" },
-  ...(hub === "questions" ? [{ name: hubLabels[hub], path: "/questions/" }] : []),
+  ...(hub === "questions" || hub === "guides" ? [{ name: hubLabels[hub], path: `/${hub}/` }] : []),
   { name: d.h1, path },
 ];
 

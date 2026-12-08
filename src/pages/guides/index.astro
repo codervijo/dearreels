@@ -1,0 +1,76 @@
+---
+// src/pages/guides/index.astro
+// Hub for the /guides/ collection (v1.E; added once guides reached 4 entries).
+// CollectionPage + ItemList JSON-LD, same pattern as /questions/.
+import { getCollection } from "astro:content";
+import ContentLayout from "../../layouts/ContentLayout.astro";
+
+const site = "https://dearreels.com";
+const path = "/guides/";
+const guides = (await getCollection("guides")).sort((a, b) => a.data.order - b.data.order);
+
+const title = "Guides: Gifts and Story Services for Parents";
+const description =
+  "Guides for families with aging parents: thoughtful gifts that aren't more stuff, and how story services like Storyworth and Dearreels compare.";
+
+const collectionLd = {
+  "@type": "CollectionPage",
+  name: title,
+  description,
+  url: `${site}${path}`,
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: guides.map((g, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      url: `${site}/guides/${g.id}/`,
+      name: g.data.h1,
+    })),
+  },
+};
+---
+<ContentLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[collectionLd]}
+  breadcrumbs={[
+    { name: "Home", path: "/" },
+    { name: "Guides", path },
+  ]}
+>
+  <section class="mx-auto max-w-3xl px-6 pt-10 pb-16">
+    <p class="text-sm uppercase tracking-[0.18em] text-primary">Guides</p>
+    <h1 class="mt-4 font-serif text-4xl leading-[1.1] tracking-tight md:text-5xl">
+      Guides for families with parents far away
+    </h1>
+    <div class="prose-dr mt-8">
+      <p>
+        Choosing a gift for a parent who says they need nothing, or working out
+        which story service suits a parent who would rather talk than write. These
+        guides are practical, and honest about where each option fits.
+      </p>
+    </div>
+
+    <ul class="mt-12 grid gap-4">
+      {guides.map((g) => (
+        <li>
+          <a
+            href={`/guides/${g.id}/`}
+            class="block rounded-xl border border-border p-6 transition hover:bg-accent/30"
+          >
+            <span class="font-serif text-2xl tracking-tight">{g.data.h1}</span>
+            <span class="mt-2 block text-muted-foreground">{g.data.summary}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="prose-dr mt-12">
+      <p>
+        Looking for conversation starters instead? Browse the
+        <a href="/questions/">questions to ask your parents and grandparents</a>.
+      </p>
+    </div>
+  </section>
+</ContentLayout>

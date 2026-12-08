@@ -148,6 +148,7 @@ const essays = (await getCollection("essays")).sort(byOrder);
         <div>
           <p class="text-sm font-medium">Guides</p>
           <ul class="mt-3 space-y-2 text-sm text-muted-foreground">
+            <li><a href="/guides/" class="hover:text-foreground">All guides</a></li>
             {guides.map((g) => (
               <li><a href={`/guides/${g.id}/`} class="hover:text-foreground">{g.data.h1}</a></li>
             ))}
