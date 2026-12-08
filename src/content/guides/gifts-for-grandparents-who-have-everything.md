@@ -5,6 +5,9 @@ h1: "Gift ideas for grandparents who have everything"
 eyebrow: "Guides"
 summary: "What to give grandparents who need nothing: time with the grandchildren, their voices, their own stories, and help they won't ask for."
 published: 2026-12-08
+image:
+  src: /images/gifts-for-grandparents-childs-drawing.webp
+  alt: "A child handing a crayon drawing to a grandparent"
 order: 4
 ---
 

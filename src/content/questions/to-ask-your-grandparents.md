@@ -6,6 +6,9 @@ eyebrow: "Questions to ask"
 summary: "A hundred questions for grandma or grandpa: the world they grew up in, how they met, hard years, a few just for fun, and what they want you to know."
 updated: 2026-12-08
 published: 2026-10-30
+image:
+  src: /images/questions-to-ask-your-grandparents-photo-album.webp
+  alt: "A child's hand and a grandparent's hand pointing at an old family photograph"
 order: 3
 ---
 

@@ -5,6 +5,9 @@ h1: "Questions to ask your parents while there's time"
 eyebrow: "Questions to ask"
 summary: "Seventy questions for while there's still time: their story, their lessons, their regrets, and their wishes."
 published: 2026-12-08
+image:
+  src: /images/questions-to-ask-your-parents-old-letters.webp
+  alt: "Hands lifting a faded photograph from a box of old family letters"
 order: 6
 ---
 

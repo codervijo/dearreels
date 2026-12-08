@@ -5,6 +5,9 @@ h1: "Gifts for aging parents who say they don't need anything"
 eyebrow: "Guides"
 summary: "What to give older parents who have everything: time, practical help, connection, and gifts made from their own stories."
 published: 2026-12-08
+image:
+  src: /images/gifts-for-aging-parents-shared-lunch.webp
+  alt: "A younger and an older person sharing a home-cooked lunch at a small table"
 order: 3
 ---
 

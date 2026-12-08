@@ -5,6 +5,9 @@ h1: "Storyworth questions: how they work, and 52 to use"
 eyebrow: "Guides"
 summary: "How Storyworth picks and sends its weekly questions, what makes a prompt good, and a year of prompts you can use anywhere."
 published: 2026-12-08
+image:
+  src: /images/storyworth-questions-notebook-tea.webp
+  alt: "An older person's hand resting on a blank notebook beside a cup of tea"
 order: 2
 ---
 

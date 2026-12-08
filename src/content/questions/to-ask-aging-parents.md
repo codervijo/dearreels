@@ -6,6 +6,9 @@ eyebrow: "Questions to ask"
 summary: "For parents who are getting older: how they're really doing, the memories worth asking about, and the practical conversations about health, home and care."
 published: 2026-10-30
 updated: 2026-12-08
+image:
+  src: /images/questions-to-ask-aging-parents-sitting-room.webp
+  alt: "A sunlit sitting room in an older parent's home with an armchair and reading glasses"
 order: 5
 ---
 

@@ -6,6 +6,9 @@ eyebrow: "Questions to ask"
 summary: "A hundred questions about her childhood, her own mother, the years before you, the person she is now, and a few just for fun."
 updated: 2026-12-08
 published: 2026-10-30
+image:
+  src: /images/questions-to-ask-your-mom-kitchen.webp
+  alt: "An older woman's hands grinding coconut on a stone grinder in a home kitchen"
 order: 1
 ---
 

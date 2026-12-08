@@ -5,6 +5,9 @@ h1: "Staying close to parents who live far away"
 eyebrow: "Essays"
 summary: "On distance, guilt, and why small weekly rituals keep families closer than long, rare calls."
 published: 2026-10-30
+image:
+  src: /images/staying-close-to-parents-far-away-window.webp
+  alt: "A phone and a cup of tea on a windowsill at dusk, city lights beyond"
 order: 1
 ---
 

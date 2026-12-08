@@ -6,6 +6,9 @@ eyebrow: "Questions to ask"
 summary: "A hundred specific questions about his work, his own father, the risks he took, a few funny ones, and what he'd tell you now."
 updated: 2026-12-08
 published: 2026-10-30
+image:
+  src: /images/questions-to-ask-your-dad-sunday-paper.webp
+  alt: "An older man's hands holding a folded newspaper beside a glass of tea on a verandah"
 order: 2
 ---
 

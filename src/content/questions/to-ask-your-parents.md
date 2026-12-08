@@ -6,6 +6,9 @@ eyebrow: "Questions to ask"
 summary: "Eighty questions to know your parents as people: their childhoods, how they met, raising you, a few funny ones, and what they've learned."
 updated: 2026-12-08
 published: 2026-10-30
+image:
+  src: /images/questions-to-ask-your-parents-wedding-album.webp
+  alt: "Two older people's hands turning the pages of an old wedding album"
 order: 4
 ---
 

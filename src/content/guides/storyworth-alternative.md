@@ -5,6 +5,9 @@ h1: "A Storyworth alternative for families who live far apart"
 eyebrow: "Guides"
 summary: "How Storyworth and Dearreels differ: email or text and a book, or WhatsApp, voice notes and a family archive."
 published: 2026-10-30
+image:
+  src: /images/storyworth-alternative-voice-note.webp
+  alt: "An older woman's hand holding a phone to record a voice note on a balcony"
 order: 1
 ---
 
