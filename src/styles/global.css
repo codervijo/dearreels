@@ -145,3 +145,11 @@
     background: color-mix(in oklch, var(--color-destructive) 6%, transparent);
   }
 }
+
+/* v1.D: question lists print cleanly (chrome hidden via print:hidden) */
+@media print {
+  body { background: #fff; color: #000; }
+  .prose-dr a { color: inherit; text-decoration: none; }
+  .prose-dr h2 { break-after: avoid; }
+  .prose-dr li { break-inside: avoid; }
+}

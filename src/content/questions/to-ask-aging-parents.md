@@ -1,98 +1,123 @@
 ---
-title: "Questions to Ask Your Parents Before They Die (and Now)"
-description: "Gentle questions to ask aging parents about their life, wishes, regrets and what matters to them, asked while there's time, without it feeling morbid."
+title: "Questions to Ask Aging Parents: Life, Health and Home"
+description: "Questions to ask aging parents about their days, memories, health, home, money and care, and how to raise the practical ones without a fight."
 h1: "Questions to ask your aging parents"
 eyebrow: "Questions to ask"
-summary: "Gentle questions for parents who are getting older: their story, their wishes, and the things you'd regret not asking."
+summary: "For parents who are getting older: how they're really doing, the memories worth asking about, and the practical conversations about health, home and care."
 published: 2026-10-30
+updated: 2026-12-08
 order: 5
 ---
 
-At some point, often after a hospital visit or a phone call that goes on
-a little too long, you notice your parents have become old. And with it
-comes a quiet panic: there are things you've never asked, and the window
-won't stay open forever.
+When parents get older, two kinds of questions start to matter: the ones
+that keep you close (how they're really doing, what they remember, what
+makes a good day) and the practical ones about health, home, money and
+care. Ask the first kind often and the second kind rarely, in their own
+separate conversations. Parents who feel heard in the first are far more
+willing to talk about the second.
 
-People search for "questions to ask your parents before they die." It's an
-honest phrase, but it frames the conversation as a race against an ending.
-In practice, the best of these conversations aren't about death at all.
-They're about knowing someone fully while they're still here: their story,
-their wishes, the things they'd like you to carry forward.
+It usually starts with a small sign. A fall that "wasn't anything." A
+prescription you didn't know about. A phone call where they repeat a
+story from last week. You realise you don't really know how their days go
+any more, and you don't know what they'd want if things got harder.
 
-This list is organised from easy to harder. Start at the top. Most of what
-matters will come up long before you reach the end.
+## How to raise it without a fight
 
-## How to ask without making it heavy
+- **Ask, don't announce.** "How are you finding the stairs?" opens a
+  conversation. "We need to talk about you moving" ends one.
+- **Lead with what they want.** Most older people want to stay independent
+  and in control. Frame practical questions around protecting that.
+- **One topic per conversation.** Health one week, the house another.
+  Stacking them feels like an intervention.
+- **Talk to siblings first.** Agree among yourselves before you ask your
+  parent anything practical, so they don't hear three different plans.
+- **Keep asking the warm questions too.** If every call has become about
+  medicine and money, the relationship starts to feel like case
+  management, for both of you.
 
-- **Don't announce it.** "I want to ask you some questions before it's too
-  late" will make anyone tense. "I was wondering about something" won't.
-- **Mix light with deep.** A question about a favourite meal one week, a
-  question about regrets the next.
-- **Separate the practical from the personal.** Questions about care and
-  paperwork matter, but ask them in a different conversation from the
-  memories.
-- **Accept "I don't want to talk about that."** You can come back to it
-  later, or never. Being trusted matters more than the answer.
-- **Keep their voice.** If they're willing to send voice notes, record the
-  answers in their own words. Years later, the voice is often what people
-  miss most.
+## How they're really doing
 
-## Their story
+1. What does a normal day look like for you now, from morning to night?
+2. What's the best part of your week?
+3. Who do you see or talk to most days?
+4. Is there anything you used to enjoy that you've stopped doing? Why?
+5. What's been harder lately than it used to be?
+6. Do you ever feel lonely? When is it worst?
+7. What would make your days better right now?
+8. Is there anything you'd like more help with but haven't asked for?
+9. What are you looking forward to this month?
 
-1. What's the earliest thing you remember?
-2. Who were the most important people in your life growing up?
-3. What was the turning point of your life, the moment things changed direction?
-4. What are you proudest of?
-5. What was the happiest period of your life?
-6. What's a story about yourself you'd like us to remember?
-7. Who should we know about from the family's past, people we've never met?
+## Their memories
 
-## Love and family
+Reminiscing isn't small talk. For many older people it's the most
+enjoyable conversation of the week, and the answers are worth keeping.
 
-8. What did you learn about love from your own parents?
-9. What did you hope for us when we were born?
-10. What's your favourite memory of us as a family?
-11. Is there anything you wish we'd done more of together?
-12. What do you hope your grandchildren know about you?
-13. Is there anyone in the family you'd like us to look after or stay close to?
+10. What's the earliest thing you remember?
+11. What was your neighbourhood like when you were a child?
+12. What was the happiest period of your life?
+13. Who were the most important people in your life growing up?
+14. What's a story about yourself you'd like us to remember?
+15. What was the turning point of your life?
+16. What music did you love when you were young?
+17. Who should we know about from the family's past, people we never met?
+18. What do you believe now that you didn't when you were young?
 
-## Lessons and beliefs
+## Health
 
-14. What do you believe now that you didn't when you were young?
-15. What's the best advice you were ever given?
-16. What's the advice you'd give me now, for the rest of my life?
-17. What brings you peace?
-18. What role has faith or belief played in your life?
-19. What does a good life mean to you?
+19. How have you been feeling, honestly?
+20. Who is your doctor now, and when did you last see them?
+21. What medicines are you taking, and do you manage them easily?
+22. Is anything worrying you about your health that you haven't mentioned?
+23. How are your eyesight and hearing these days?
+24. How are you sleeping?
+25. Have you had any falls or near-falls, even small ones?
+26. Would you like someone to come with you to appointments?
 
-## Regrets and unfinished things
+## Home and getting around
 
-20. Is there anything you regret?
-21. Is there someone you'd like to reconcile with, or say something to?
-22. Is there anything you'd like to do, see or visit while you can?
-23. Is there something you've always wanted to tell me?
-24. Is there anything you'd like to ask *me*?
+27. Is the house getting harder to look after?
+28. Are the stairs, bathroom or kitchen difficult at all?
+29. How do you get to the shops and appointments now?
+30. How do you feel about driving these days?
+31. If you couldn't stay in this house one day, where would you want to live?
+32. Would you ever consider living closer to one of us, or with one of us?
+33. Who nearby could help in an emergency?
 
-## Their wishes
+## Money and paperwork
 
-25. What matters most to you about the years ahead?
-26. Where would you most like to live as you get older?
-27. What would make your days better right now?
-28. When the time comes, what's important to you about your care?
-29. Are there things, like objects, recipes or letters, you'd like to go to particular people?
-30. How would you like to be remembered?
-31. Are there any traditions or rituals you'd like us to keep?
+34. Are you comfortable financially, or is anything worrying you?
+35. Is there someone you trust to help with bills if you ever need it?
+36. Where are your important documents kept?
+37. Is there a will, and does someone know where it is?
+38. Have you named someone to make decisions if you can't?
+39. Are there any accounts or debts we should know about?
 
-## The practical conversation
+## Care and wishes
 
-These are worth asking, but in their own, separate conversation, ideally
-with siblings involved:
+40. If you needed more help day to day, what kind of help would you accept?
+41. How would you feel about someone coming into the house to help?
+42. What matters most to you about how you're cared for?
+43. Have you thought about what medical treatment you would or wouldn't want?
+44. Is there anything you want us to promise you?
 
-- Where are important documents kept?
-- Is there a will, and who knows where it is?
-- Who should we contact, such as a doctor, lawyer or close friend, if something happens?
-- Do you have wishes about medical care we should know about?
-- Is there anything you're worried about that we can help sort out now?
+## When you live far away
+
+Many adult children have this conversation from another city or another
+country. Distance changes what you can see. You can't notice the unopened
+post or the stairs they've started avoiding.
+
+45. Who sees you most weeks, and could I have their number?
+46. Is there a neighbour or friend who'd call me if something seemed wrong?
+47. What's the best time for us to talk, when you're not tired?
+48. When I visit, what would you most like us to do together?
+49. Would it help if I sorted some things out online for you?
+50. How would you like to stay in touch between visits?
+
+## The deeper questions
+
+If you're looking for the harder questions, about regrets, how they want
+to be remembered and what they'd want at the end, they have their own
+page: [questions to ask your parents while there's time](/questions/to-ask-your-parents-before-they-die/).
 
 ## Not one conversation, many
 
@@ -104,8 +129,8 @@ What works better is a small, regular rhythm. [Dearreels](/#how) sends your
 parent one gentle question a week on WhatsApp, written by a person and sent
 in their own language. They answer when they like, by voice note, video or
 text. Over a year, the answers build into a private archive for the
-family. It doesn't treat the past as something to preserve before it's
-lost; it keeps you close now, week by week.
+family. It keeps you close now, week by week, and that closeness is what
+makes the practical conversations possible when they come.
 
-If you live far from your parents, you may also want to read
+If you live far from your parents, read
 [staying close to parents who live far away](/essays/staying-close-to-parents-far-away/).

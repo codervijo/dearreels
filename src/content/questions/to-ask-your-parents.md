@@ -1,12 +1,20 @@
 ---
-title: "Questions to Ask Your Parents: 50 to Know Them Better"
-description: "50 questions to ask your parents about their childhood, how they met, raising you and what they've learned, to know them as people, not just parents."
+title: "Questions to Ask Your Parents: 80 Deep and Funny Ones"
+description: "80 questions to ask your parents, from how they met and raising you to funny ones, to know them as people, not just parents."
 h1: "Questions to ask your parents"
 eyebrow: "Questions to ask"
-summary: "Fifty questions to know your parents as people: their childhoods, how they met, raising you and what they've learned."
+summary: "Eighty questions to know your parents as people: their childhoods, how they met, raising you, a few funny ones, and what they've learned."
+updated: 2026-12-08
 published: 2026-10-30
 order: 4
 ---
+
+The best questions to ask your parents are the ones about the years before
+you: how they met, what they wanted at twenty, what their own parents
+expected of them. Ask each of them separately sometimes, because their
+versions of the same story rarely match. The 80 questions below run from
+their early lives to what they've learned, with a section of funny ones
+that work well when both of them are in the room.
 
 There's a strange moment in adult life when you realise your parents were
 once people your age, uncertain and ambitious and making it up as they
@@ -86,19 +94,58 @@ correct each other's versions. For lists aimed at one parent, see
 38. How can I be more helpful from where I am?
 39. What do you miss about when we lived at home?
 
+## About us
+
+40. What was each of us like as a baby?
+41. Which of us was the hardest to raise, and why?
+42. What did you think we'd each grow up to be?
+43. What's something about me you understood before I did?
+44. When did you first feel you could trust us with something big?
+45. What do you wish we'd asked you sooner?
+46. What do you think we get from each of you?
+
+## Money, work and values
+
+47. What did your parents teach you about money?
+48. What's the best money decision you ever made? The worst?
+49. What did you want us to value most?
+50. Which rule of the house mattered most to you?
+51. What did you argue about most when we were young?
+52. What did you go without so we could have something?
+53. What do you think matters more than people realise?
+54. What did you learn from a failure?
+
+## Just for fun
+
+55. What's the most trouble either of you ever got into?
+56. Who was the better dancer, honestly?
+57. Which of you was the stricter parent? Do you agree?
+58. What's the most embarrassing thing that happened on a date?
+59. What did your parents not know about you as teenagers?
+60. What was your worst holiday disaster as a family?
+61. Which of us cried the most as a baby?
+62. What's a family story that gets told wrong every time?
+63. What fashion did you love that you'd never wear now?
+64. What did you argue about that seems ridiculous now?
+65. If you could relive one year together, which one?
+66. What did you think of each other's families at first? Be diplomatic.
+67. Which of us is most like each of you?
+68. What's your favourite bad film?
+69. What's one thing you'd still like to try together?
+
 ## What they've learned
 
-40. What do you know now that you wish you'd known at thirty?
-41. What's the best decision you ever made?
-42. What would you do differently?
-43. What makes a marriage work, in your experience?
-44. What are you most proud of?
-45. What's the best advice your own parents gave you?
-46. What do you hope your grandchildren learn from you?
-47. When were you happiest as a family?
-48. What do you want us to remember about you?
-49. What's something you've always wanted to tell us?
-50. Is there a question you're surprised nobody has asked you?
+70. What do you know now that you wish you'd known at thirty?
+71. What's the best decision you ever made?
+72. What would you do differently?
+73. What makes a marriage work, in your experience?
+74. What are you most proud of?
+75. What's the best advice your own parents gave you?
+76. What do you hope your grandchildren learn from you?
+77. When were you happiest as a family?
+78. What do you want us to remember about you?
+79. What's something you've always wanted to tell us?
+80. Is there a question you're surprised nobody has asked you?
 
 ## The habit, not the interview
 
@@ -111,4 +158,5 @@ parent on WhatsApp each week, in their own language. They answer when they
 like, by voice note, video or a few lines. Every reply is gathered into a
 private archive for the family. If your parents are getting older and you
 feel the time narrowing, see
-[questions to ask your aging parents](/questions/to-ask-aging-parents/).
+[questions to ask your aging parents](/questions/to-ask-aging-parents/) and
+[questions to ask your parents while there's time](/questions/to-ask-your-parents-before-they-die/).

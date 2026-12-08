@@ -87,7 +87,8 @@ one with a better book.
 If you'd like to try the questions before choosing anything, start with
 our free lists: [questions to ask your mom](/questions/to-ask-your-mom/),
 [questions to ask your dad](/questions/to-ask-your-dad/) and
-[questions to ask your grandparents](/questions/to-ask-your-grandparents/).
+[questions to ask your grandparents](/questions/to-ask-your-grandparents/),
+or borrow a year of prompts from [Storyworth questions: how they work, and 52 to use](/guides/storyworth-questions/).
 
 *Storyworth is a trademark of its owner. Dearreels is not affiliated with
 Storyworth. Details about Storyworth are taken from its public website as

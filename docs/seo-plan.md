@@ -79,3 +79,45 @@ the hub; every page links to the cornerstone essay and the landing page.
   "before they die" is a secondary term (title tag, body), never the H1.
 - **Landing page:** fix the "Dearreals" wordmark typo only. The hero copy
   ("captures your parents' stories") stays for the operator to rewrite.
+
+## v1.D plan (2026-12-08)
+
+**Inputs.** GSC Sep 1 – Dec 7: all 10 URLs indexed, 4 clicks, content pages
+at positions 50–99. Google already tests the content pages for "before they
+die" phrasings (≈40 impressions across "questions to ask your parents / dad /
+grandparents / a dying parent before they die" variants). Serpstat US
+(`getKeywords`, KD ≤35) and live US SERPs via treg, both pulled 2026-12-08.
+
+**SERP checks that changed the PRD page list:**
+
+| Query | What ranks | Decision |
+|---|---|---|
+| questions to ask your parents before they die (320, KD 3) | storii, end-of-life/estate pages, Reddit, Pinterest; legacy + wishes intent | **New page.** Different SERP from "questions to ask aging parents" (A Place for Mom, AgingCare, NPR, wustl: care, money, health intent) |
+| questions to ask your grandma (880, KD 2) | same URLs as "questions to ask your grandparents" (thegoodtrade, Storyworth, FamilySearch, HeritageWhisper, swflretirement, Aegis); Serpstat's `right_spelling` maps it to grandparents | **No new page.** Strengthen the grandparents page for grandma/grandpa instead (title, sections) |
+| funny questions to ask your mom (260, KD 6) | general "questions to ask your mom" pages with a funny section (Storyworth, Today) | **No new pages.** Add a light/funny section to the mom, dad and parents pages |
+| storyworth questions (1,000, KD 15) | weak: Pinterest pins, a Facebook video, a third-party helper; AI Overview cites Storyworth's own library | **New page** `/guides/storyworth-questions/` |
+| storyworth review (1,900, KD 2–3) | Reddit, Storyworth's own review post, Trustpilot, NYT Wirecutter, first-hand reviews | **Deferred.** Every ranking page is first-hand or aggregates real users. A review by a competitor that hasn't used the product would be second-hand and fails the content-honesty rule. Revisit only if the operator uses Storyworth |
+
+**v1.D page set:**
+
+| URL | Target | Change |
+|---|---|---|
+| `/questions/to-ask-your-parents-before-they-die/` | questions to ask your parents before they die (+ mom/dad/a parent/dying parent variants) | new; takes the legacy / regrets / wishes material from the aging-parents page |
+| `/questions/to-ask-aging-parents/` | questions to ask aging parents / elderly parents | retargeted away from "before they die" toward connection + the practical conversations (health, home, money, care) that rank for this query |
+| `/questions/to-ask-your-mom/` | questions to ask your mom | expanded to 100; funny/light section |
+| `/questions/to-ask-your-dad/` | questions to ask your dad | expanded to 100; funny/light section; "before he dies" pointer |
+| `/questions/to-ask-your-grandparents/` | questions to ask your grandparents / grandma / grandpa | expanded to 100; grandma- and grandpa-specific sections; title names both |
+| `/questions/to-ask-your-parents/` | questions to ask your parents | expanded; funny/light section |
+| `/guides/storyworth-questions/` | storyworth questions | new: how Storyworth's questions work (facts from its site, dated) + prompts in that spirit |
+
+All question pages get a print stylesheet (header, CTA and footer hidden), so
+"Print this list" works without a separate PDF.
+
+**Tone decision (2026-12-08, operator):** "before they die" reads as too
+harsh on the page. The search phrase stays in the URL and title tag only;
+the H1, description and every internal link use "while there's time".
+Softer phrasings ("before it's too late", "while you can") have ~no search
+volume (Serpstat, 2026-12-08), so the phrase has to stay in the title to rank.
+The broader rule: ranking isn't the only goal. Readers of these pages are
+often going through something hard, so on-page wording stays gentle even
+when the search phrase isn't (`docs/CLAUDE.md` § Conventions, content tone).

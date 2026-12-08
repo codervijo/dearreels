@@ -1,12 +1,20 @@
 ---
-title: "Questions to Ask Your Mom: 60 for Real Conversations"
-description: "60 questions to ask your mom about her childhood, her life, her mother, and you, written to turn a routine call into a real conversation."
+title: "Questions to Ask Your Mom: 100 Deep, Funny and Real"
+description: "100 questions to ask your mom: her childhood, her own mother, her twenties, you, and some funny ones, to turn a routine call into a real conversation."
 h1: "Questions to ask your mom"
 eyebrow: "Questions to ask"
-summary: "Sixty questions about her childhood, her own mother, the years before you, and the person she is now."
+summary: "A hundred questions about her childhood, her own mother, the years before you, the person she is now, and a few just for fun."
+updated: 2026-12-08
 published: 2026-10-30
 order: 1
 ---
+
+If you're not sure what to talk to your mom about, ask her about a
+specific moment from before you were born: her first job, the house she
+grew up in, the day she met your father. Specific questions get stories;
+general ones ("how was your childhood?") get "fine". The 100 questions
+below are grouped from easy to deep, with a section of funny ones for
+when the call needs lightening.
 
 You probably know your mother better than almost anyone does, and still
 there are whole rooms of her life you've never been inside. Who she was at
@@ -98,18 +106,70 @@ more", is worth twenty ticked off a list.
 49. What makes you laugh lately?
 50. If you could spend one ordinary day anywhere, where would it be?
 
+## Her friends
+
+51. Who was your best friend at school, and what did you two get up to?
+52. Which friend have you known the longest?
+53. Who's the friend you'd call in the middle of the night?
+54. Was there a friendship that ended that you still miss?
+55. What did you and your friends do on a Saturday night at twenty?
+56. Which of your friends do you think I'd like most?
+57. Who did you confide in when you were young?
+58. What's the best thing a friend ever did for you?
+59. Who made you laugh hardest when you were growing up?
+
+## Work and the things she's good at
+
+60. What was your first job, and how did you get it?
+61. What were you better at than anyone realised?
+62. What work, paid or not, are you proudest of?
+63. Was there a career you wanted but didn't pursue?
+64. Who taught you the most at work?
+65. How did you manage everything when we were small?
+66. What skill do you wish you'd learned earlier?
+67. What's something you can do that I never learned from you?
+
+## Food and the kitchen
+
+68. Which dish do you make that I should learn before anything else?
+69. Who taught you to cook?
+70. What did you eat on special occasions growing up?
+71. What's the worst kitchen disaster you've ever had?
+72. Which meal reminds you of your mother?
+73. What did you cook when money was tight?
+74. Is there a recipe you've never written down?
+75. What food from home do you miss most?
+
+## Just for fun
+
+76. What's the most trouble you ever got into?
+77. What was the worst haircut you ever had?
+78. What fashion did you love that you'd never admit to now?
+79. Which celebrity did you have a crush on?
+80. What's the most embarrassing thing I did as a child?
+81. If you could swap lives with anyone for a week, who would it be?
+82. What was your most ridiculous argument with Dad?
+83. What's a rule you broke as a teenager that you never told your parents about?
+84. What's the silliest thing you believed as a child?
+85. If you had a theme song, what would it be?
+86. What would your younger self think of you now?
+87. What's the best prank you ever played, or had played on you?
+88. Which of your children is most like you? Be honest.
+89. What's something you've always wanted to try but haven't dared?
+90. What's your most useless talent?
+
 ## The bigger questions
 
-51. What are you most grateful for?
-52. What do you believe now that you didn't believe when you were young?
-53. What's the best advice anyone ever gave you?
-54. What would you tell your younger self?
-55. What do you hope your grandchildren know about you?
-56. When have you felt most at home?
-57. What do you want to be remembered for?
-58. What do you still want to do?
-59. Is there anyone you've lost touch with that you think about?
-60. What should I ask you that I haven't?
+91. What are you most grateful for?
+92. What do you believe now that you didn't believe when you were young?
+93. What's the best advice anyone ever gave you?
+94. What would you tell your younger self?
+95. What do you hope your grandchildren know about you?
+96. When have you felt most at home?
+97. What do you want to be remembered for?
+98. What do you still want to do?
+99. Is there anyone you've lost touch with that you think about?
+100. What should I ask you that I haven't?
 
 ## Making it a habit
 
@@ -124,5 +184,7 @@ photo or a few lines of text. At the end of the year, your family has every
 answer in one private archive.
 
 If your father is still around, the [questions to ask your dad](/questions/to-ask-your-dad/)
-are a good companion to this list. And if the distance itself is the
+are a good companion to this list. For the harder questions, about regrets
+and how she wants to be remembered, see
+[questions to ask your parents while there's time](/questions/to-ask-your-parents-before-they-die/). And if the distance itself is the
 problem, read [staying close to parents who live far away](/essays/staying-close-to-parents-far-away/).

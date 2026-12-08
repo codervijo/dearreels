@@ -54,7 +54,7 @@ const essays = (await getCollection("essays")).sort(byOrder);
   </Fragment>
 
   <div class="min-h-screen bg-background text-foreground">
-    <header class="mx-auto flex max-w-6xl items-center justify-between px-6 py-7">
+    <header class="print:hidden mx-auto flex max-w-6xl items-center justify-between px-6 py-7">
       <a href="/" class="font-serif text-xl tracking-tight">Dearreels</a>
       <nav class="hidden gap-8 text-sm text-muted-foreground md:flex">
         <a href="/questions/" class="hover:text-foreground">Questions to ask</a>
@@ -69,7 +69,7 @@ const essays = (await getCollection("essays")).sort(byOrder);
       </a>
     </header>
 
-    <nav aria-label="Breadcrumb" class="mx-auto max-w-3xl px-6 pt-4">
+    <nav aria-label="Breadcrumb" class="print:hidden mx-auto max-w-3xl px-6 pt-4">
       <ol class="flex flex-wrap gap-2 text-sm text-muted-foreground">
         {breadcrumbs.map((c, i) => (
           <li class="flex gap-2">
@@ -90,7 +90,7 @@ const essays = (await getCollection("essays")).sort(byOrder);
       <slot />
     </main>
 
-    <aside class="mx-auto max-w-3xl px-6 pb-20">
+    <aside class="print:hidden mx-auto max-w-3xl px-6 pb-20">
       <div class="rounded-2xl border border-border bg-accent/30 p-8 md:p-10">
         <p class="text-sm uppercase tracking-[0.18em] text-primary">One question a week</p>
         <h2 class="mt-3 font-serif text-3xl tracking-tight">Let the questions arrive on their own.</h2>
@@ -113,7 +113,7 @@ const essays = (await getCollection("essays")).sort(byOrder);
       </div>
     </aside>
 
-    <footer class="border-t border-border/60">
+    <footer class="print:hidden border-t border-border/60">
       <div class="mx-auto grid max-w-6xl gap-10 px-6 py-12 md:grid-cols-4">
         <div>
           <a href="/" class="font-serif text-lg">Dearreels</a>

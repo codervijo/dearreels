@@ -1,12 +1,20 @@
 ---
-title: "Questions to Ask Your Grandparents About Their Life"
-description: "50 questions to ask your grandma or grandpa about their childhood, their country, love, hard years and what they want you to know. Easy to ask from afar."
+title: "Questions to Ask Your Grandparents (Grandma & Grandpa)"
+description: "100 questions to ask your grandma or grandpa: their childhood, their country, love, hard years, funny ones, and what they want you to know."
 h1: "Questions to ask your grandparents"
 eyebrow: "Questions to ask"
-summary: "Fifty questions for grandma or grandpa: the world they grew up in, how they met, hard years and what they want you to know."
+summary: "A hundred questions for grandma or grandpa: the world they grew up in, how they met, hard years, a few just for fun, and what they want you to know."
+updated: 2026-12-08
 published: 2026-10-30
 order: 3
 ---
+
+Good questions to ask your grandma or grandpa start with the concrete:
+the house they grew up in, what they ate, how they got to school, how
+they met each other. From there, stories about family, hard years and
+what they've learned tend to follow on their own. The 100 questions below
+include sections just for grandma, just for grandpa, and a few funny ones
+that work well for grandchildren of any age.
 
 Your grandparents grew up in a world that has mostly disappeared. The
 streets have changed, the jobs are gone, and many of the people they
@@ -107,6 +115,71 @@ message, an answer by voice note.
 49. What do you want our family to always remember?
 50. What would you like to tell me that you've never had the chance to?
 
+## Work and everyday life
+
+51. What work did you do, and how did you learn it?
+52. How much did things cost when you were young, like bread, a bus ticket or a film?
+53. What did a normal working day look like for you?
+54. What did you do on your day off?
+55. What job do people do today that would have amazed you as a child?
+56. What job from your time has completely disappeared?
+
+## Faith, festivals and the year
+
+57. What festivals did your family celebrate, and how?
+58. What did you wear on special days?
+59. What role did faith play in your home growing up?
+60. Which celebration do you miss most from when you were young?
+61. What did weddings look like in your village or town?
+62. What's a custom from your childhood that our family has lost?
+
+## Questions for your grandma
+
+63. What was your mother like, and what did she teach you?
+64. What did girls your age dream of becoming?
+65. What were you allowed to do, and not allowed to do, growing up?
+66. Who taught you to cook, and what was the first thing you made?
+67. What was the first thing you bought with your own money?
+68. What did you wear on your wedding day?
+69. What was it like bringing up children when you did?
+70. What's the bravest thing you've ever done?
+71. What do you wish you'd been able to do that women can do now?
+72. What advice would you give your granddaughter?
+73. What's a saying of your mother's that you still use?
+74. What's the best present anyone ever gave you?
+75. What makes you laugh, even now?
+
+## Questions for your grandpa
+
+76. What was your father's work, and did you ever help with it?
+77. What did boys your age do for fun?
+78. What was your first job, and what did you earn?
+79. Did you ever have a bicycle, a scooter or a car of your own? Tell me about it.
+80. What's the hardest physical work you've ever done?
+81. Who was your closest friend, and what happened to him?
+82. How did you ask grandma to marry you, or how was it arranged?
+83. What's something you built, grew or fixed that you're proud of?
+84. What did you worry about most as a young father?
+85. What's the most useful thing your father taught you?
+86. What advice would you give your grandson?
+87. What sport or game did you love?
+88. What's a story from your life you've never told anyone in the family?
+
+## Just for fun
+
+89. What's the naughtiest thing you ever did as a child?
+90. Did you have a nickname? How did you get it?
+91. What did you think of the first music you heard on the radio?
+92. What's the funniest thing that ever happened at a family wedding?
+93. What were you scared of as a child?
+94. What did you think the year 2000 would look like?
+95. What's the silliest thing my mom or dad did as a child?
+96. If you could be any age again for one day, which age?
+97. What's a game you played that I should learn?
+98. What did you and your friends call the teachers behind their backs?
+99. What's the best thing about being a grandparent?
+100. What do you think I'll be like when I'm your age?
+
 ## When you live far away
 
 For many families the grandparents live in another country, and weekly
@@ -119,4 +192,6 @@ photo or text, whenever they like. Every answer is gathered into a private
 archive the whole family can keep and share.
 
 See also [questions to ask your parents](/questions/to-ask-your-parents/) and
-[questions to ask your aging parents](/questions/to-ask-aging-parents/).
+[questions to ask your aging parents](/questions/to-ask-aging-parents/). For
+the questions families wish they'd asked in time, see
+[questions to ask your parents while there's time](/questions/to-ask-your-parents-before-they-die/).

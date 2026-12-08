@@ -82,3 +82,12 @@ https://search.google.com/search-console directly.
 - **Action:** `v1.B`. Built 8 pages per `docs/seo-plan.md`, with internal links from the landing nav/footer. Deployed 2026-10-30 (`782a7d7`); live sitemap lists 9 URLs. IndexNow pinged for the 8 new URLs on 2026-10-30. Still to do: request indexing of the hub in GSC.
 - **Result:** TBD — review 2026-11-27
 - **Learning:** TBD
+
+## 2026-12-08 — "Before they die" page: softened heading lands better with readers, while the title tag keeps it ranking
+- **Status:** testing
+- **Hypothesis:** The operator finds "before they die" too harsh and at odds with the "connection, not preservation" framing. `/questions/to-ask-your-parents-before-they-die/` keeps the phrase only in the URL and title tag, where it is needed to rank (~1,100 US searches/mo across variants, KD 2–6; softer phrasings have ~no volume). The visible heading, description and link text say "while there's time." If this works, the page earns clicks without readers bouncing off the tone.
+- **KPI:** (1) Search: impressions and position for "before they die" / "dying parent" queries on this URL; CTR versus the other question pages at similar positions (a low CTR suggests the title reads as too grim in the SERP). (2) Readers: GA4 average engagement time and engaged-session rate on this page versus the mom/dad pages; clicks from it to `/#signup`. (3) Any reader or family feedback about tone (email, signup notes).
+- **Baseline:** Page not live yet. Before v1.D, "before they die" variants earned ≈40 impressions on the aging-parents and grandparents pages at positions ~44–98, with 0 clicks (GSC, Sep 1 – Dec 7).
+- **Action:** `v1.D`. New page; H1 "Questions to ask your parents while there's time"; title tag "Questions to Ask Your Parents Before They Die"; all internal links use the softer wording (operator decision 2026-12-08, `docs/seo-plan.md` § v1.D plan).
+- **Result:** TBD — review 28 days after v1.D deploys (deploy date not set yet).
+- **Learning:** TBD. If CTR or engagement lags the other question pages, try a softer title tag next (e.g. "…Before It's Too Late") and compare. That trades some ranking for tone.

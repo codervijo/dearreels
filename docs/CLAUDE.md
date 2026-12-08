@@ -53,6 +53,14 @@ uv run portfolio project seo dearreels.com
     `src/pages/[hub]/[slug].astro`. Only `/questions/` has a hub index page.
     To add a page, drop in a `.md` file. Keyword and page plan:
     `docs/seo-plan.md`.
+  - Content tone (operator, 2026-12-08): ranking is not the only goal.
+    Readers often arrive during hard moments (an ageing or ill parent, grief,
+    distance), so treat them with care and don't be in-their-face about
+    death, illness or loss. When the searched phrase is harsh (e.g. "before
+    they die"), keep it to the URL, title tag and at most one gentle mention
+    in the body. The H1, meta description, link text and cards use softer
+    wording ("while there's time"). Choose care over a marginal SEO gain.
+    Example and its tracking: `docs/growth.md` 2026-12-08 entry.
   - Internal URLs and canonicals always end in `/`, matching the sitemap.
   - `src/__tests__/site.test.js` checks **built** output (`dist/`) for every
     page: title/description length, canonical = path, indexable + in

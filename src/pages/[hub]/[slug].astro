@@ -71,14 +71,22 @@ const updated = (d.updated ?? d.published).toLocaleDateString("en-US", {
   <article class="mx-auto max-w-3xl px-6 pt-10 pb-16">
     <p class="text-sm uppercase tracking-[0.18em] text-primary">{d.eyebrow}</p>
     <h1 class="mt-4 font-serif text-4xl leading-[1.1] tracking-tight md:text-5xl">{d.h1}</h1>
-    <p class="mt-4 text-sm text-muted-foreground">Updated {updated}</p>
+    <p class="mt-4 text-sm text-muted-foreground">
+      Updated {updated}
+      {hub === "questions" && (
+        <>
+          <span aria-hidden="true"> · </span>
+          <button type="button" data-print class="print:hidden underline underline-offset-2 hover:text-foreground">Print this list</button>
+        </>
+      )}
+    </p>
     <div class="prose-dr mt-10">
       <Content />
     </div>
   </article>
 
   {related.length > 0 && (
-    <section class="mx-auto max-w-3xl px-6 pb-16">
+    <section class="print:hidden mx-auto max-w-3xl px-6 pb-16">
       <h2 class="font-serif text-2xl tracking-tight">More {hubLabels[hub].toLowerCase()}</h2>
       <ul class="mt-6 grid gap-4 md:grid-cols-2">
         {related.map((r) => (
@@ -96,3 +104,6 @@ const updated = (d.updated ?? d.published).toLocaleDateString("en-US", {
     </section>
   )}
 </ContentLayout>
+<script>
+  document.querySelectorAll("[data-print]").forEach((b) => b.addEventListener("click", () => window.print()));
+</script>
