@@ -61,6 +61,15 @@ uv run portfolio project seo dearreels.com
     in the body. The H1, meta description, link text and cards use softer
     wording ("while there's time"). Choose care over a marginal SEO gain.
     Example and its tracking: `docs/growth.md` 2026-12-08 entry.
+  - Images (v1.F, 2026-12-08): content-page images are generated with
+    imagemill from `docs/images-v1F.csv` (run on the host; imagemill isn't in
+    the site container) into `public/images/`, then referenced in frontmatter
+    as `image: { src, alt }`. The image shows under the H1 and becomes the
+    page's `og:image`. Style: warm everyday scenes, no faces, no text or
+    brands, and no illness, hospital or mourning imagery (content-tone rule
+    above). `site.test.js` fails if a referenced image is missing from `dist/`.
+    Licence (operator, 2026-12-08): CC BY 4.0, credit "dearreels.com", declared
+    in the ImageObject JSON-LD; IPTC metadata should mark them AI-generated.
   - Internal URLs and canonicals always end in `/`, matching the sitemap.
   - `src/__tests__/site.test.js` checks **built** output (`dist/`) for every
     page: title/description length, canonical = path, indexable + in

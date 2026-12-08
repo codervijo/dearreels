@@ -48,7 +48,20 @@ const article = {
   author: { "@id": `${site}/#organization` },
   publisher: { "@id": `${site}/#organization` },
   mainEntityOfPage: `${site}${path}`,
-  image: `${site}/hero-parent.jpg`,
+  image: d.image
+    ? {
+        "@type": "ImageObject",
+        url: `${site}${d.image.src}`,
+        width: d.image.width,
+        height: d.image.height,
+        caption: d.image.alt,
+        creditText: "Dearreels (dearreels.com)",
+        // CC BY 4.0 with credit to dearreels.com (operator, 2026-12-08)
+        license: "https://creativecommons.org/licenses/by/4.0/",
+        acquireLicensePage: "https://creativecommons.org/licenses/by/4.0/",
+        copyrightNotice: "Dearreels, CC BY 4.0",
+      }
+    : `${site}/hero-parent.jpg`,
 };
 
 const related = siblings
@@ -67,6 +80,7 @@ const updated = (d.updated ?? d.published).toLocaleDateString("en-US", {
   type="article"
   jsonLd={[article]}
   breadcrumbs={breadcrumbs}
+  image={d.image}
 >
   <article class="mx-auto max-w-3xl px-6 pt-10 pb-16">
     <p class="text-sm uppercase tracking-[0.18em] text-primary">{d.eyebrow}</p>
@@ -80,6 +94,17 @@ const updated = (d.updated ?? d.published).toLocaleDateString("en-US", {
         </>
       )}
     </p>
+    {d.image && (
+      <img
+        src={d.image.src}
+        alt={d.image.alt}
+        width={d.image.width}
+        height={d.image.height}
+        fetchpriority="high"
+        decoding="async"
+        class="print:hidden mt-8 aspect-[3/2] w-full rounded-2xl object-cover"
+      />
+    )}
     <div class="prose-dr mt-10">
       <Content />
     </div>

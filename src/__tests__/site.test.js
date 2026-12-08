@@ -95,6 +95,13 @@ describe('built site (dist/)', () => {
         expect(html.match(/<h1[\s>]/g)?.length).toBe(1);
       });
 
+      it('local <img> and og:image files exist in dist/', () => {
+        const srcs = [...html.matchAll(/<img[^>]*\ssrc="(\/[^"]+)"/g)].map((m) => m[1]);
+        const og = attr(html, /property="og:image" content="([^"]*)"/);
+        if (og?.startsWith(site)) srcs.push(og.slice(site.length));
+        for (const s of srcs) expect(existsSync(join(dist, s)), `${path} → ${s}`).toBe(true);
+      });
+
       it('has parseable JSON-LD', () => {
         const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
         expect(blocks.length).toBeGreaterThan(0);

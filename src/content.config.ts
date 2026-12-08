@@ -17,6 +17,17 @@ const page = z.object({
   updated: z.coerce.date().optional(),
   // ordering on hub pages / related lists
   order: z.number().default(100),
+  // v1.F: one imagemill image per page (docs/images-v1F.csv). Shown under the
+  // H1 and used as og:image; without it the page falls back to hero-parent.jpg.
+  // Style rule: docs/CLAUDE.md "Images".
+  image: z
+    .object({
+      src: z.string().regex(/^\/images\/[a-z0-9-]+\.(webp|jpg|png)$/),
+      alt: z.string().min(10),
+      width: z.number().default(1536),
+      height: z.number().default(1024),
+    })
+    .optional(),
 });
 
 const collection = (hub: string) =>

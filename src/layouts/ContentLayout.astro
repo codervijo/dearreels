@@ -20,9 +20,10 @@ interface Props {
   jsonLd?: Record<string, unknown>[];
   breadcrumbs: Crumb[];
   noindex?: boolean;
+  image?: { src: string; width: number; height: number };
 }
 
-const { title, description, path, type, jsonLd = [], breadcrumbs, noindex = false } = Astro.props;
+const { title, description, path, type, jsonLd = [], breadcrumbs, noindex = false, image } = Astro.props;
 const site = "https://dearreels.com";
 
 const breadcrumbLd = {
@@ -50,6 +51,7 @@ const essays = (await getCollection("essays")).sort(byOrder);
       type={type}
       jsonLd={[...jsonLd, breadcrumbLd]}
       noindex={noindex}
+      image={image}
     />
   </Fragment>
 
